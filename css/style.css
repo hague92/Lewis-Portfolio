@@ -1,0 +1,180 @@
+body {
+  color: #40514e;
+  margin: 0;
+  text-align: center;
+  font-family: 'Alegreya' sans-serif;
+}
+
+h1 {
+  color: #66bfbf;
+  font-size: 5.625rem;
+  margin: 1px auto 0 auto;
+  font-family: "Anta", sans-serif;
+}
+
+h2 {
+  color: #66bfbf;
+  font-family: "Alegreya", sans-serif;
+  font-size: 2.5rem;
+  font-weight: normal;
+  padding-bottom: 10px;
+}
+
+h3 {
+  color: #11999e;
+  font-family: "Alegrya", sans-serif;
+}
+
+p {
+  line-height: 2;
+}
+
+hr {
+  border: dotted black 6px;
+  border-bottom: none;
+  width: 4%;
+  margin: 50px auto;
+}
+
+a {
+  color: #023233;
+  font-family: "Alegreya", sans-serif;
+  margin: 10px 10px;
+  text-decoration: none;
+}
+
+a:hover {
+  color: black;
+}
+
+.top-container {
+    background-color: rgb(174, 224, 231);
+    position: relative;
+}
+
+.middle-container {
+    background-color: rgb(174, 224, 231);
+    position: relative;
+}
+
+.bottom-container {
+  background-color: rgb(174, 224, 231);
+  position: relative;
+
+}
+
+.skill-row {
+  width: 50%;
+  margin: 100px auto 100px auto;
+  text-align: center;
+}
+
+.burgers-burpees {
+    font-size: 1.5rem;
+}
+
+.burgers-burpees-text {
+    width: 50%;
+    margin: auto;
+    font-weight: bold;
+}
+
+.intro {
+  width: 50%;
+  margin: auto;
+ margin-bottom: 100px;
+}
+
+.coding {
+    font-size: 1.5rem;
+}
+
+.coding-info {
+    width: 50%;
+    margin: auto;
+    margin-bottom: 100px;
+}
+
+.burgers {
+    font-size: 1.5rem;
+}
+
+.burgers-text {
+    width: 50%;
+    margin: auto;
+    margin-bottom: 100px;
+}
+
+.hr {
+    background-color: rgb(174, 224, 231);
+}
+
+.contact-message {
+  width: 50%;
+  margin: auto;
+  margin-bottom: 100px;
+}
+
+.copyright {
+  color: black;
+  font-size: 1rem;
+  padding: 20px 0;
+}
+
+.top-computer-screen {
+  position: relative;
+  right: 200px;
+  top: 10px;
+}
+
+.bottom-computer-screen {
+  position: relative;
+  left: 200px;
+  bottom: 10px;
+}
+
+.footer-link {
+    position: relative;
+    margin-top: 5
+}
+.btn {
+  background: #11cdd4;
+  background-image: -webkit-linear-gradient(top, #11cdd4, #11999e);
+  background-image: -moz-linear-gradient(top, #11cdd4, #11999e);
+  background-image: -ms-linear-gradient(top, #11cdd4, #11999e);
+  background-image: -o-linear-gradient(top, #11cdd4, #11999e);
+  background-image: linear-gradient(to bottom, #11cdd4, #11999e);
+  -webkit-border-radius: 8;
+  -moz-border-radius: 8;
+  border-radius: 8px;
+  font-family: 'Alegreya', sans-serif;
+  color: #ffffff;
+  font-size: 20px;
+  padding: 10px 20px 10px 20px;
+  text-decoration: none;
+}
+
+.parent {
+  display: grid;
+  grid-template-columns: 0.5fr 1fr;
+  grid-template-rows: repeat(1, 1fr);
+  width: 50%;
+  margin: 100px auto 0 auto;
+  text-align: left;
+  row-gap: 2rem;
+}
+
+/* .typing {
+  grid-area: 1 / 1 / 3 / 3;
+}
+.coding {
+  grid-area: 1 / 1 / 2 / 2;
+}
+.chillies {
+  grid-area: 1 / 2 / 2 / 3;
+}
+.hot-wings {
+  grid-area: 2 / 1 / 3 / 2;
+} */
+
+
